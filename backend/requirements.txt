@@ -1,0 +1,13 @@
+# Runtime dependencies for the ErgoAI API.
+# Versions already used by the project are pinned exactly. New packages use a
+# compatible range; after installing, run `pip freeze > requirements.lock` to
+# record the exact versions you tested with.
+fastapi==0.141.1
+uvicorn==0.53.0
+pydantic==2.13.5
+python-dotenv==1.2.3
+google-genai==2.23.0
+PyMySQL>=1.1,<2
+argon2-cffi>=23.1,<26
+# Time zone database for zoneinfo on Windows (Linux/macOS have it built in)
+tzdata

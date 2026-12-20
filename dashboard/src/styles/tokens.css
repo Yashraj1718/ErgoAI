@@ -1,0 +1,98 @@
+/*
+ * ErgoAI design tokens.
+ * Visual language: the spirit level and the plumb line. Calm, cool surfaces;
+ * colour is reserved for alignment state (aligned / drifting / alert).
+ */
+
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("/fonts/AtkinsonHyperlegibleNext-Variable.woff2") format("woff2-variations"),
+       url("/fonts/AtkinsonHyperlegibleNext-Variable.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Core palette */
+  --plaster: #eef1f2;        /* page */
+  --panel: #ffffff;          /* raised surfaces, chart surface */
+  --panel-sunk: #e4e9eb;     /* wells: inputs, vial tube, tracks */
+  --rule: #d5dcdf;           /* borders, dividers */
+  --rule-strong: #b7c2c7;
+  --graphite: #1f2a30;       /* primary text, plumb line */
+  --slate: #5c6b73;          /* secondary text, axes */
+  --aligned: #1e6b66;        /* in tolerance, primary actions */
+  --aligned-ink: #ffffff;
+  --aligned-wash: #dcebe9;
+  --amber: #d99a00;          /* drifting: persistence timer, level bubble */
+  --amber-wash: #f7ecd0;
+  --strain: #b3261e;         /* alert state only */
+  --strain-wash: #f6dedc;
+  --focus: #1b64be;
+
+  /* Chart series (validated categorical order; colour follows the entity) */
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --series-4: #f2a600;
+  --series-5: #ee7fac;
+  --series-6: #008a17;
+  --chart-grid: #e1e6e8;
+
+  /* Type */
+  --font: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, "Segoe UI", sans-serif;
+  --text-sm: 0.875rem;   /* 14 */
+  --text-md: 1rem;       /* 16 */
+  --text-lg: 1.25rem;    /* 20 */
+  --text-xl: 1.75rem;    /* 28 */
+  --text-2xl: 2.75rem;   /* 44 */
+
+  /* Space: 4/8 rhythm */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px;
+
+  /* Shape: radius follows hierarchy, not one value everywhere */
+  --r-control: 6px;
+  --r-panel: 10px;
+  --r-pill: 999px;
+
+  --overlay-shadow: 0 12px 32px rgb(17 23 26 / 0.18);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --t-fast: 120ms;
+  --t-med: 220ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --plaster: #11171a;
+    --panel: #182024;
+    --panel-sunk: #0d1214;
+    --rule: #2a363c;
+    --rule-strong: #3b4a52;
+    --graphite: #e6ecee;
+    --slate: #98a6ad;
+    --aligned: #4fb3a9;
+    --aligned-ink: #0b1517;
+    --aligned-wash: #17322f;
+    --amber: #f0b429;
+    --amber-wash: #3a2f12;
+    --strain: #f06a5e;
+    --strain-wash: #3d1c19;
+    --focus: #6aabf1;
+
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --series-4: #d28e05;
+    --series-5: #e24d8b;
+    --series-6: #0aac23;
+    --chart-grid: #243035;
+
+    --overlay-shadow: 0 12px 32px rgb(0 0 0 / 0.5);
+  }
+}

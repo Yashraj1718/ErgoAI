@@ -1,0 +1,16 @@
+{
+  "name": "posturedetectionsystem",
+  "version": "1.0.0",
+  "description": "A multi-user web app that watches your sitting posture through your webcam, **entirely inside your browser**, and shows how each of your workstation setups is working for you.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
